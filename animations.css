@@ -1,0 +1,146 @@
+body {
+    background-color: #2c3e50; 
+    background-image: radial-gradient(circle, #34495e 0%, #2c3e50 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; 
+    color: white; 
+    font-family: sans-serif;
+}
+marquee {
+    font-size: 20px;
+}
+div {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 50%;
+}
+@keyframes example1 {
+    from { background-color: blue; }
+    to { background-color: yellow; }
+}
+.div1 {
+    animation-name: example1;
+    animation-duration: 4s;
+}
+@keyframes example2 {
+    0% { background-color: blue; }
+    25% { background-color: gray; }
+    50% { background-color: green; }
+    75% { background-color: violet; }
+    100% { background-color: yellow; }
+}
+.div2 {
+    animation-name: example2;
+    animation-duration: 4s;
+}
+@keyframes example3 {
+    0% { background-color: blue; left: 0px; top: 0px; }
+    100% { background-color: yellow; left: 0px; top: 0px; }
+}
+.div3 {
+    animation-name: example3;
+    animation-duration: 4s;
+    position: relative;
+}
+@keyframes example4 {
+    0% { background-color: blue; left: 0px; top: 0px; }
+    25% { background-color: gray; left: 400px; top: 0px; }
+    50% { background-color: green; left: 400px; top: 400px; }
+    75% { background-color: violet; left: 0px; top: 400px; }
+    100% { background-color: yellow; left: 0px; top: 0px; }
+}
+.div4 {
+    animation-name: example4;
+    animation-duration: 8s;
+    animation-delay: 2s;
+    position: relative;
+}
+.div5 {
+    animation-name: example4;
+    animation-duration: 8s;
+    animation-delay: -2s;
+    position: relative;
+}
+.div6 {
+    animation-name: example4;
+    animation-duration: 8s;
+    animation-delay: -4s;
+    position: relative;
+}
+.div7 {
+    animation-name: example4;
+    animation-duration: 8s;
+    animation-delay: -6s;
+    position: relative;
+    animation-iteration-count: infinite;
+}
+.div8 {
+    animation-name: example4;
+    animation-duration: 8s;
+    animation-delay: 2s;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+}
+.div9 {
+    animation-name: example4;
+    animation-duration: 8s;
+    animation-delay: 2s;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.div10 {
+    animation-name: example4;
+    animation-duration: 8s;
+    animation-delay: 2s;
+    position: relative;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+@keyframes example10 {
+    0% { background-color: blue; left: 0px; top: 0px; }
+    100% { background-color: yellow; left: 1000px; top: 0px; }
+}
+.div11 {
+    animation-name: example10;
+    animation-duration: 4s;
+    position: relative;
+    animation-timing-function: ease;
+}
+@keyframes example11 {
+    0% { background-color: blue; left: 0px; top: 0px; }
+    100% { background-color: yellow; left: 1000px; top: 0px; }
+}
+.div12 {
+    animation-name: example11;
+    animation-duration: 4s;
+    position: relative;
+    animation-timing-function: linear;
+}
+@keyframes example12 {
+    0% { background-color: blue; left: 0px; top: 0px; }
+    100% { background-color: yellow; left: 1000px; top: 0px; }
+}
+.div13 {
+    animation-name: example12;
+    animation-duration: 4s;
+    position: relative;
+    animation-timing-function: ease-in;
+}
+@keyframes example13 {
+    0% { background-color: blue; left: 0px; top: 0px; }
+    100% { background-color: yellow; left: 1000px; top: 0px; }
+}
+@keyframes example14 {
+    0% { background-color: blue; left: 0px; top: 0px; }
+    100% { background-color: yellow; left: 1000px; top: 0px; }
+}
+.div14 {
+    animation-name: example14;
+    animation-duration: 4s;
+    position: relative;
+    animation-timing-function: ease-in-out;
+}
